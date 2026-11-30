@@ -1,76 +1,50 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102b35">
-  <meta name="description" content="الشافعي كلينيك — عيادة متخصصة في أمراض الصدر والجهاز التنفسي.">
-  <title>الشافعي كلينيك | رعاية أمراض الصدر</title>
-  <style>
-    :root{--ink:#102b35;--teal:#167c80;--mint:#dff3ef;--paper:#f7faf9;--muted:#60747a;--white:#fff;--line:#e2ece9;--gold:#d9b979}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.8}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.top{background:var(--ink);color:#eaf7f4;font-size:13px;padding:8px 0}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    header{background:#ffffffed;backdrop-filter:blur(12px);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px}.mark{width:42px;height:42px;border-radius:14px;background:var(--ink);display:grid;place-items:center;color:white;font-size:23px}
-    .links{display:flex;gap:24px;color:#39545b;font-size:14px}.nav-actions{display:flex;gap:9px;align-items:center}.btn{border:0;border-radius:12px;padding:11px 17px;font-weight:700;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
-    .primary{background:var(--teal);color:white}.soft{background:var(--mint);color:var(--ink)}.lang{background:white;border:1px solid var(--line);color:var(--ink)}
-    .hero{padding:76px 0 65px;background:radial-gradient(circle at 12% 20%,#dff3ef 0,transparent 32%),linear-gradient(130deg,#f7faf9,#edf6f3)}
-    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.eyebrow{color:var(--teal);font-weight:800;font-size:14px;letter-spacing:.3px}
-    h1{font-size:clamp(35px,5vw,58px);line-height:1.25;margin:15px 0 18px;letter-spacing:-1.5px}.lead{color:var(--muted);font-size:18px;max-width:590px;margin:0 0 27px}
-    .hero-buttons{display:flex;gap:12px;flex-wrap:wrap}.visual{min-height:360px;border-radius:30px;background:var(--ink);position:relative;overflow:hidden;padding:34px;color:white;display:flex;align-items:end}
-    .visual:before,.visual:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:300px;height:300px;top:-90px;left:-60px}.visual:after{width:210px;height:210px;top:-45px;left:-15px}
-    .lungs{position:absolute;inset:0;display:grid;place-items:center;color:#b8e5dc;font-size:128px;opacity:.9}.visual-copy{position:relative;z-index:1}.visual-copy strong{display:block;font-size:23px}.visual-copy span{color:#c5dbd8;font-size:14px}
-    .trust{padding:24px 0;background:white;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.trust-item{display:flex;align-items:center;gap:12px;color:#35545a;font-size:14px}.trust-icon{width:38px;height:38px;display:grid;place-items:center;background:var(--mint);border-radius:12px;font-size:18px}
-    section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 36px}.section-head h2{font-size:32px;margin:7px 0}.section-head p{color:var(--muted);margin:0}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 8px 30px #153b3508}.card-icon{width:48px;height:48px;border-radius:15px;background:var(--mint);display:grid;place-items:center;font-size:23px}.card h3{margin:15px 0 6px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
-    .about{background:#edf6f3}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center}.about-art{min-height:280px;border-radius:25px;background:linear-gradient(145deg,#12323b,#1b6668);display:grid;place-items:center;color:#d8f2ec;font-size:80px}.about h2{font-size:32px;margin:8px 0 12px}.about p{color:var(--muted)}
-    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;border-radius:18px;background:white;border:1px solid var(--line)}.num{color:var(--teal);font-weight:900;font-size:13px}
-    .contact{background:var(--ink);color:white}.contact .section-head p{color:#bdd0ce}.contact-panel{background:#ffffff0d;border:1px solid #ffffff20;border-radius:22px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}.contact-panel p{margin:4px 0;color:#bdd0ce}
-    footer{padding:22px 0;background:#0b2028;color:#a9bfbd;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    .notice{font-size:12px;color:#75898d;margin-top:16px}
-    @media(max-width:800px){.links{display:none}.hero-grid,.about-grid{grid-template-columns:1fr;gap:28px}.visual{min-height:260px}.cards,.steps{grid-template-columns:1fr 1fr}.trust-grid{grid-template-columns:1fr}.hero{padding:52px 0}.about-art{min-height:200px}}
-    @media(max-width:520px){nav{height:66px}.brand{font-size:16px}.mark{width:38px;height:38px}.nav-actions .btn{padding:9px 11px}.cards,.steps{grid-template-columns:1fr}section{padding:55px 0}.contact-panel{padding:22px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b43">
+<meta name="description" content="DR Shaf3y Clinic — عيادة أمراض الصدر. للحجز والاستفسارات اتصل بنا.">
+<title>DR Shaf3y Clinic | الشافعي كلينيك</title>
+<style>
+:root{--navy:#123b43;--teal:#168b88;--mint:#e4f4f0;--bg:#f4f8f7;--muted:#647a7d;--white:#fff}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0,#d9eee8 0,transparent 38%),var(--bg);font-family:Tahoma,Arial,sans-serif;color:var(--navy);display:flex;justify-content:center;padding:34px 16px}
+main{width:min(100%,460px);text-align:center}.lang{display:flex;justify-content:flex-start;margin-bottom:18px}button{font:inherit;cursor:pointer}.language{border:1px solid #d6e6e1;background:#fff;color:var(--navy);border-radius:30px;padding:8px 14px;font-size:13px}
+.profile{background:#fff;border:1px solid #e3eeea;border-radius:28px;padding:30px 24px 24px;box-shadow:0 18px 55px #123b4310}
+.logo{width:88px;height:88px;border-radius:25px;background:linear-gradient(145deg,var(--navy),#1b7775);display:grid;place-items:center;margin:0 auto 16px;color:#fff;font-size:40px;font-weight:bold}
+h1{font-size:25px;margin:0 0 7px} .subtitle{margin:0;color:var(--muted);font-size:14px;line-height:1.8}
+.divider{height:1px;background:#edf2f0;margin:23px 0}
+.actions{display:grid;gap:12px}.link{display:flex;align-items:center;gap:13px;text-align:right;padding:14px 16px;border:1px solid #e4eeeb;border-radius:16px;background:#fff;color:var(--navy);text-decoration:none;transition:.18s}
+.link:hover{transform:translateY(-2px);border-color:#a9d4ca;box-shadow:0 8px 20px #123b430c}.ico{width:42px;height:42px;flex:0 0 42px;border-radius:13px;background:var(--mint);display:grid;place-items:center;font-size:20px}.label{font-weight:700;font-size:15px}.hint{display:block;color:var(--muted);font-size:12px;margin-top:3px;direction:ltr;text-align:right}
+.primary{background:var(--navy);color:#fff;border-color:var(--navy)}.primary .ico{background:#ffffff20;color:#fff}.primary .hint{color:#c6dcda}
+footer{font-size:11px;color:#829596;margin:18px 0 0}.note{font-size:11px;color:#819193;line-height:1.8;margin:18px 5px 0}
+html[dir="ltr"] .link{text-align:left}html[dir="ltr"] .hint{text-align:left}
+@media(max-width:380px){body{padding:18px 12px}.profile{padding:25px 17px}h1{font-size:22px}}
+</style>
 </head>
 <body>
-  <div class="top"><div class="wrap"><span data-ar="عيادة متخصصة في أمراض الصدر والجهاز التنفسي" data-en="Chest and respiratory care clinic">عيادة متخصصة في أمراض الصدر والجهاز التنفسي</span><span>El Shafie Clinic</span></div></div>
-  <header><nav class="wrap">
-    <a class="brand" href="#home"><span class="mark">✚</span><span>الشافعي كلينيك<small style="display:block;font-size:10px;color:#71868a;font-weight:500;direction:ltr;text-align:right">EL SHAFIE CLINIC</small></span></a>
-    <div class="links"><a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a><a href="#about" data-ar="عن العيادة" data-en="About">عن العيادة</a><a href="#booking" data-ar="الحجز" data-en="Booking">الحجز</a></div>
-    <div class="nav-actions"><button class="btn lang" id="language">English</button><a class="btn primary" href="#booking" data-ar="احجز موعدك" data-en="Book an appointment">احجز موعدك</a></div>
-  </nav></header>
-  <main id="home">
-    <section class="hero"><div class="wrap hero-grid">
-      <div><div class="eyebrow" data-ar="رعاية واهتمام بصحة الجهاز التنفسي" data-en="Care for your respiratory health">رعاية واهتمام بصحة الجهاز التنفسي</div>
-        <h1 data-ar="نَفَس أفضل يبدأ بالاهتمام بصحتك" data-en="Breathe easier. Start with better care.">نَفَس أفضل يبدأ بالاهتمام بصحتك</h1>
-        <p class="lead" data-ar="الشافعي كلينيك — مساحة طبية تهتم بتقييم أعراض الصدر والجهاز التنفسي، ومتابعة الحالة بخطة واضحة بالتعاون مع الطبيب." data-en="El Shafie Clinic — focused care for chest and respiratory symptoms, with thoughtful assessment and follow-up guided by your doctor.">الشافعي كلينيك — مساحة طبية تهتم بتقييم أعراض الصدر والجهاز التنفسي، ومتابعة الحالة بخطة واضحة بالتعاون مع الطبيب.</p>
-        <div class="hero-buttons"><a class="btn primary" href="#booking" data-ar="تواصل للحجز ←" data-en="Contact to book →">تواصل للحجز ←</a><a class="btn soft" href="#services" data-ar="اكتشف الخدمات" data-en="Explore services">اكتشف الخدمات</a></div>
-      </div>
-      <div class="visual"><div class="lungs">♧</div><div class="visual-copy"><strong data-ar="صحة تنفسك تهمنا" data-en="Your breathing matters">صحة تنفسك تهمنا</strong><span data-ar="تقييم طبي • متابعة • توعية" data-en="Assessment • Follow-up • Awareness">تقييم طبي • متابعة • توعية</span></div></div>
-    </div></section>
-    <div class="trust"><div class="wrap trust-grid"><div class="trust-item"><span class="trust-icon">♡</span><span data-ar="اهتمام بكل مريض واحتياجاته" data-en="Care centered on each patient">اهتمام بكل مريض واحتياجاته</span></div><div class="trust-item"><span class="trust-icon">⌕</span><span data-ar="تقييم الأعراض ومتابعة الحالة" data-en="Symptom assessment and follow-up">تقييم الأعراض ومتابعة الحالة</span></div><div class="trust-item"><span class="trust-icon">＋</span><span data-ar="معلومات طبية واضحة وموثوقة" data-en="Clear, reliable health information">معلومات طبية واضحة وموثوقة</span></div></div></div>
-    <section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow" data-ar="خدمات العيادة" data-en="Clinic services">خدمات العيادة</div><h2 data-ar="اهتمام بصحة الصدر والتنفس" data-en="Respiratory health support">اهتمام بصحة الصدر والتنفس</h2><p data-ar="يتم تحديد الفحوصات وخطة المتابعة المناسبة بعد تقييم الطبيب للحالة." data-en="Tests and follow-up plans are determined by the doctor after assessing each case.">يتم تحديد الفحوصات وخطة المتابعة المناسبة بعد تقييم الطبيب للحالة.</p></div>
-      <div class="cards">
-        <article class="card"><div class="card-icon">☁</div><h3 data-ar="أعراض الجهاز التنفسي" data-en="Respiratory symptoms">أعراض الجهاز التنفسي</h3><p data-ar="تقييم أعراض مثل الكحة وضيق التنفس والصفير وألم الصدر." data-en="Assessment of symptoms such as cough, shortness of breath, wheezing and chest discomfort.">تقييم أعراض مثل الكحة وضيق التنفس والصفير وألم الصدر.</p></article>
-        <article class="card"><div class="card-icon">♡</div><h3 data-ar="متابعة أمراض الصدر" data-en="Chest condition follow-up">متابعة أمراض الصدر</h3><p data-ar="متابعة الحالة والاستجابة للخطة العلاجية التي يحددها الطبيب." data-en="Monitoring conditions and response to the care plan prescribed by the doctor.">متابعة الحالة والاستجابة للخطة العلاجية التي يحددها الطبيب.</p></article>
-        <article class="card"><div class="card-icon">⌁</div><h3 data-ar="التوعية والوقاية" data-en="Awareness and prevention">التوعية والوقاية</h3><p data-ar="إرشادات عامة تساعدك على فهم صحة الرئتين ومتى تطلب الرعاية الطبية." data-en="General guidance on lung health and when to seek medical care.">إرشادات عامة تساعدك على فهم صحة الرئتين ومتى تطلب الرعاية الطبية.</p></article>
-      </div></div></section>
-    <section class="about" id="about"><div class="wrap about-grid"><div class="about-art">✚</div><div><div class="eyebrow" data-ar="عن الشافعي كلينيك" data-en="About El Shafie Clinic">عن الشافعي كلينيك</div><h2 data-ar="رعاية طبية تبدأ بالاستماع إليك" data-en="Care that starts by listening">رعاية طبية تبدأ بالاستماع إليك</h2><p data-ar="نؤمن أن فهم الأعراض والتاريخ الصحي للمريض خطوة أساسية في رحلة الرعاية. هدفنا تقديم تجربة منظمة وواضحة من أول تواصل وحتى المتابعة." data-en="Understanding symptoms and a patient's medical history is an essential part of care. Our aim is to make every step clear, organized and supportive.">نؤمن أن فهم الأعراض والتاريخ الصحي للمريض خطوة أساسية في رحلة الرعاية. هدفنا تقديم تجربة منظمة وواضحة من أول تواصل وحتى المتابعة.</p></div></div></section>
-    <section><div class="wrap"><div class="section-head"><div class="eyebrow" data-ar="خطوات بسيطة" data-en="Simple steps">خطوات بسيطة</div><h2 data-ar="كيف تحجز زيارتك؟" data-en="How to book your visit">كيف تحجز زيارتك؟</h2></div><div class="steps">
-      <div class="step"><div class="num">01</div><h3 data-ar="تواصل مع العيادة" data-en="Contact the clinic">تواصل مع العيادة</h3><p data-ar="استخدم رقم الهاتف أو واتساب بعد إضافتهما للموقع." data-en="Use the phone number or WhatsApp details once published.">استخدم رقم الهاتف أو واتساب بعد إضافتهما للموقع.</p></div>
-      <div class="step"><div class="num">02</div><h3 data-ar="اختر موعدًا مناسبًا" data-en="Choose a suitable time">اختر موعدًا مناسبًا</h3><p data-ar="استفسر عن المواعيد المتاحة وأي تعليمات قبل الزيارة." data-en="Ask about available appointments and any preparation instructions.">استفسر عن المواعيد المتاحة وأي تعليمات قبل الزيارة.</p></div>
-      <div class="step"><div class="num">03</div><h3 data-ar="احضر للزيارة" data-en="Attend your visit">احضر للزيارة</h3><p data-ar="أحضر التقارير أو الفحوصات السابقة إن وجدت." data-en="Bring previous reports or test results if available.">أحضر التقارير أو الفحوصات السابقة إن وجدت.</p></div>
-    </div></div></section>
-    <section class="contact" id="booking"><div class="wrap"><div class="section-head"><div class="eyebrow" style="color:#8ed2c6" data-ar="الحجز والاستفسارات" data-en="Appointments and enquiries">الحجز والاستفسارات</div><h2 data-ar="يسعدنا تواصلك معنا" data-en="We would be glad to hear from you">يسعدنا تواصلك معنا</h2><p data-ar="سيتم تفعيل أزرار الاتصال والحجز وإضافة العنوان ومواعيد العمل بعد إدخال بيانات العيادة المعتمدة." data-en="Phone, booking, address and opening hours will be published after the clinic's verified details are added.">سيتم تفعيل أزرار الاتصال والحجز وإضافة العنوان ومواعيد العمل بعد إدخال بيانات العيادة المعتمدة.</p></div>
-      <div class="contact-panel"><div><h3 style="margin:0" data-ar="الشافعي كلينيك" data-en="El Shafie Clinic">الشافعي كلينيك</h3><p data-ar="عيادة أمراض الصدر والجهاز التنفسي" data-en="Chest and respiratory clinic">عيادة أمراض الصدر والجهاز التنفسي</p></div><span class="btn soft" data-ar="بيانات الحجز قريبًا" data-en="Booking details coming soon">بيانات الحجز قريبًا</span></div>
-      <p class="notice" style="color:#9bb3b1" data-ar="المحتوى الموجود بالموقع تعريفي ولا يُغني عن الكشف الطبي أو استشارة الطبيب. في حالة صعوبة شديدة أو مفاجئة في التنفس، اطلب المساعدة الطبية الطارئة فورًا." data-en="This website is informational and does not replace medical evaluation. For sudden or severe breathing difficulty, seek emergency medical help immediately.">المحتوى الموجود بالموقع تعريفي ولا يُغني عن الكشف الطبي أو استشارة الطبيب. في حالة صعوبة شديدة أو مفاجئة في التنفس، اطلب المساعدة الطبية الطارئة فورًا.</p>
-    </div></section>
-  </main>
-  <footer><div class="wrap foot"><span>© <span id="year"></span> El Shafie Clinic</span><span data-ar="جميع الحقوق محفوظة" data-en="All rights reserved">جميع الحقوق محفوظة</span></div></footer>
-  <script>
-    const langButton=document.getElementById('language');let lang='ar';
-    langButton.addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-ar]').forEach(el=>{el.textContent=el.dataset[lang]});langButton.textContent=lang==='ar'?'English':'العربية'});
-    document.getElementById('year').textContent=new Date().getFullYear();
-  </script>
+<main>
+<div class="lang"><button class="language" id="language">English</button></div>
+<div class="profile">
+<div class="logo" aria-label="Clinic logo">✚</div>
+<h1 data-ar="DR Shaf3y Clinic" data-en="DR Shaf3y Clinic">DR Shaf3y Clinic</h1>
+<p class="subtitle" data-ar="الشافعي كلينيك · عيادة أمراض الصدر" data-en="El Shaf3y Clinic · Chest Clinic">الشافعي كلينيك · عيادة أمراض الصدر</p>
+<div class="divider"></div>
+<div class="actions">
+<a class="link primary" href="tel:01155608125"><span class="ico">☎</span><span><span class="label" data-ar="اتصل للحجز والاستفسار" data-en="Call for appointments & enquiries">اتصل للحجز والاستفسار</span><span class="hint">01155608125</span></span></a>
+<a class="link" href="https://www.facebook.com/share/1ZL8P7JCji/" target="_blank" rel="noopener"><span class="ico">f</span><span><span class="label" data-ar="صفحتنا على Facebook" data-en="Find us on Facebook">صفحتنا على Facebook</span><span class="hint">Facebook</span></span></a>
+<a class="link" href="https://share.google/UYiXqYGQMMgRG1Lsi" target="_blank" rel="noopener"><span class="ico">⌖</span><span><span class="label" data-ar="موقع العيادة" data-en="Clinic location">موقع العيادة</span><span class="hint">Google Maps</span></span></a>
+<a class="link" href="https://g.page/r/CQHWeBnKUyYREBM/review" target="_blank" rel="noopener"><span class="ico">★</span><span><span class="label" data-ar="قيّم زيارتك على Google" data-en="Review us on Google">قيّم زيارتك على Google</span><span class="hint">Google Reviews</span></span></a>
+<a class="link" href="https://ipn.eg/S/dr.m.alshafey/instapay/7iF8BJ" target="_blank" rel="noopener"><span class="ico">↗</span><span><span class="label" data-ar="الدفع عبر InstaPay" data-en="Pay with InstaPay">الدفع عبر InstaPay</span><span class="hint">InstaPay</span></span></a>
+</div>
+<p class="note" data-ar="للحجز أو الاستفسارات، يرجى التواصل على رقم العيادة. هذه الصفحة للتواصل وتسهيل الوصول إلى خدمات العيادة." data-en="For appointments or enquiries, please contact the clinic by phone. This page provides quick access to clinic contact and services.">للحجز أو الاستفسارات، يرجى التواصل على رقم العيادة. هذه الصفحة للتواصل وتسهيل الوصول إلى خدمات العيادة.</p>
+</div>
+<footer>© <span id="year"></span> DR Shaf3y Clinic</footer>
+</main>
+<script>
+let lang='ar';
+document.getElementById('language').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-ar]').forEach(el=>el.textContent=el.dataset[lang]);document.getElementById('language').textContent=lang==='ar'?'English':'العربية'});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
