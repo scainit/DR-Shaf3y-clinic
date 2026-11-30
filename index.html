@@ -9,22 +9,22 @@
 <style>
 :root{--navy:#123b43;--teal:#168b88;--mint:#e4f4f0;--bg:#f4f8f7;--muted:#647a7d;--white:#fff;--coral:#f1a18b;--lime:#cce58a;--lavender:#eee9fa}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 8% 8%,#f9e6df 0,transparent 25%),radial-gradient(circle at 92% 18%,#e6e1f5 0,transparent 26%),radial-gradient(circle at 50% 0,#d9eee8 0,transparent 42%),var(--bg);font-family:Tahoma,Arial,sans-serif;color:var(--navy);display:flex;justify-content:center;padding:34px 16px}
-main{width:min(100%,460px);text-align:center}.lang{display:flex;justify-content:flex-start;margin-bottom:18px}button{font:inherit;cursor:pointer}.language{border:1px solid #d6e6e1;background:#fff;color:var(--navy);border-radius:30px;padding:8px 14px;font-size:13px}
+main{width:min(100%,460px);text-align:center}.lang{display:flex;justify-content:flex-start;margin-bottom:18px}button{font:inherit;cursor:pointer}.language{border:1px solid #d6e6e1;background:#fff;color:var(--navy);border-radius:30px;padding:9px 15px;font-size:13px;min-height:40px;box-shadow:0 3px 10px #123b4308}.language:hover{border-color:#a9d4ca;background:#fafffd}
 .profile{position:relative;overflow:hidden;background:linear-gradient(155deg,#fff 0%,#fbfffd 58%,#f7f4ff 100%);border:1px solid #e3eeea;border-radius:30px;padding:30px 24px 24px;box-shadow:0 20px 60px #123b4314}.profile:before{content:"";position:absolute;top:-52px;left:-42px;width:142px;height:142px;border-radius:50%;background:#f9e5dc;opacity:.62;pointer-events:none}.profile:after{content:"";position:absolute;right:-52px;bottom:110px;width:120px;height:120px;border-radius:50%;background:#e4f4f0;opacity:.72;pointer-events:none}.profile>*{position:relative;z-index:1}
 .logo{width:116px;height:116px;border-radius:30px;background:linear-gradient(135deg,#e4f4f0,#fff 52%,#eee9fa);display:grid;place-items:center;margin:0 auto 17px;overflow:hidden;border:1px solid #d8eae4;box-shadow:0 8px 22px #168b8818}.logo img{width:100%;height:100%;object-fit:contain}
 h1{font-size:25px;margin:0 0 7px} .subtitle{margin:0;color:var(--muted);font-size:14px;line-height:1.8}
 .divider{height:1px;background:#edf2f0;margin:23px 0}
 .actions{display:grid;gap:12px}.link{display:flex;align-items:center;gap:13px;text-align:right;padding:14px 16px;border:1px solid #e0ece7;border-radius:18px;background:linear-gradient(110deg,#fff,#fbfefd);color:var(--navy);text-decoration:none;transition:.18s;box-shadow:0 3px 12px #123b4306}
-.link:hover{transform:translateY(-2px);border-color:#a9d4ca;box-shadow:0 9px 22px #123b4312}.ico{width:44px;height:44px;flex:0 0 44px;border-radius:14px;background:linear-gradient(145deg,#e4f4f0,#f1f8e7);display:grid;place-items:center;overflow:hidden}.ico img{width:100%;height:100%;object-fit:contain;padding:5px}.label{font-weight:700;font-size:15px}.hint{display:block;color:var(--muted);font-size:12px;margin-top:3px;direction:ltr;text-align:right}
+.link:hover{transform:translateY(-2px);border-color:#a9d4ca;box-shadow:0 9px 22px #123b4312}.link:focus-visible,.language:focus-visible{outline:3px solid #168b88;outline-offset:3px}.ico{width:44px;height:44px;flex:0 0 44px;border-radius:14px;background:linear-gradient(145deg,#e4f4f0,#f1f8e7);display:grid;place-items:center;overflow:hidden}.ico img{width:100%;height:100%;object-fit:contain;padding:5px}.label{font-weight:700;font-size:15px}.hint{display:block;color:var(--muted);font-size:12px;margin-top:3px;direction:ltr;text-align:right}
 .primary{background:linear-gradient(110deg,#123b43,#176c69);color:#fff;border-color:#176c69;box-shadow:0 7px 18px #123b4320}.primary .ico{background:#ffffff20}.whatsapp .ico{background:linear-gradient(145deg,#e8f7ed,#f2fae7)}.primary .hint{color:#c6dcda}.emergency{background:linear-gradient(110deg,#f1f8e9,#eaf5f1 62%,#f3effb);color:var(--navy);border:1px solid #c8dfcf;box-shadow:0 5px 16px #123b4308}.emergency:hover{background:linear-gradient(110deg,#eaf5df,#e1f0eb 62%,#ece6fa);border-color:var(--teal);box-shadow:0 8px 20px #123b4312}.emergency .ico{background:linear-gradient(145deg,#d5ebe3,#e5edcf)}.emergency .hint{color:#547b76}
 footer{font-size:11px;color:#829596;margin:18px 0 0}.note{font-size:11px;color:#819193;line-height:1.8;margin:18px 5px 0}
-html[dir="ltr"] .link{text-align:left}html[dir="ltr"] .hint{text-align:left}
+html[dir="ltr"] .link{text-align:left}html[dir="ltr"] .hint{text-align:left}\n@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 @media(max-width:380px){body{padding:18px 12px}.profile{padding:25px 17px}h1{font-size:22px}}
 </style>
 </head>
 <body>
 <main>
-<div class="lang"><button class="language" id="language">English</button></div>
+<div class="lang"><button class="language" id="language" type="button" aria-label="Switch language">English</button></div>
 <div class="profile">
 <div class="logo"><img src="WhatsApp%20Image%202026-11-28%20at%2010.28.50%20PM.jpeg" alt="DR Shaf3y Clinic logo"></div>
 <h1 data-ar="DR Shaf3y Clinic" data-en="DR Shaf3y Clinic">DR Shaf3y Clinic</h1>
@@ -37,7 +37,7 @@ html[dir="ltr"] .link{text-align:left}html[dir="ltr"] .hint{text-align:left}
 <a class="link" href="https://share.google/UYiXqYGQMMgRG1Lsi" target="_blank" rel="noopener"><span class="ico"><img src="google-maps.png" alt="Google Maps"></span><span><span class="label" data-ar="موقع العيادة" data-en="Clinic location">موقع العيادة</span><span class="hint">Google Maps</span></span></a>
 <a class="link" href="https://g.page/r/CQHWeBnKUyYREBM/review" target="_blank" rel="noopener"><span class="ico"><img src="google%20rate.png" alt="Google Reviews"></span><span><span class="label" data-ar="قيّم زيارتك على Google" data-en="Review us on Google">قيّم زيارتك على Google</span><span class="hint">Google Reviews</span></span></a>
 <a class="link" href="https://ipn.eg/S/dr.m.alshafey/instapay/7iF8BJ" target="_blank" rel="noopener"><span class="ico"><img src="images.png" alt="InstaPay"></span><span><span class="label" data-ar="الدفع عبر InstaPay" data-en="Pay with InstaPay">الدفع عبر InstaPay</span><span class="hint">InstaPay</span></span></a>
-<a class="link emergency" href="https://wa.me/message/HTP7N6YJGKVGK1" target="_blank" rel="noopener"><span class="ico"><img src="whatsapp.png" alt="WhatsApp"></span><span><span class="label" data-ar="للتواصل مع الطبيب في حالات الطوارئ" data-en="Contact the doctor in emergencies">للتواصل مع الطبيب في حالات الطوارئ</span><span class="hint">WhatsApp · طوارئ</span></span></a>
+<a class="link emergency" href="https://wa.me/message/HTP7N6YJGKVGK1" target="_blank" rel="noopener"><span class="ico"><img src="whatsapp.png" alt="WhatsApp"></span><span><span class="label" data-ar="للتواصل مع الطبيب في حالات الطوارئ" data-en="Contact the doctor in emergencies">للتواصل مع الطبيب في حالات الطوارئ</span><span class="hint" data-ar="WhatsApp · طوارئ" data-en="WhatsApp · Emergency">WhatsApp · طوارئ</span></span></a>
 </div>
 <p class="note" data-ar="للحجز أو الاستفسارات، يرجى التواصل على رقم العيادة. هذه الصفحة للتواصل وتسهيل الوصول إلى خدمات العيادة." data-en="For appointments or enquiries, please contact the clinic by phone. This page provides quick access to clinic contact and services.">للحجز أو الاستفسارات، يرجى التواصل على رقم العيادة. هذه الصفحة للتواصل وتسهيل الوصول إلى خدمات العيادة.</p>
 </div>
@@ -45,7 +45,7 @@ html[dir="ltr"] .link{text-align:left}html[dir="ltr"] .hint{text-align:left}
 </main>
 <script>
 let lang='ar';
-document.getElementById('language').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-ar]').forEach(el=>el.textContent=el.dataset[lang]);document.getElementById('language').textContent=lang==='ar'?'English':'العربية'});
+document.getElementById('language').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-ar]').forEach(el=>el.textContent=el.dataset[lang]);document.getElementById('language').textContent=lang==='ar'?'English':'العربية';document.getElementById('language').setAttribute('aria-label',lang==='ar'?'Switch language':'تغيير اللغة');document.title=lang==='ar'?'DR Shaf3y Clinic | الشافعي كلينيك':'DR Shaf3y Clinic | Chest Clinic'});
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body>
